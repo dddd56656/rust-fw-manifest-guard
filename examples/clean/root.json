@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "trusted_keys": [
+    {
+      "key_id": "release-key-1",
+      "alg": "Ed25519",
+      "pub_key_hex": "7fc0571e254e1022a08e66aff9dcfd348523dc39c43513e7240c0f5ce2ecc36c",
+      "role": "release",
+      "revoked": false
+    },
+    {
+      "key_id": "release-key-2",
+      "alg": "Ed25519",
+      "pub_key_hex": "104bb498085f3186c3d09472c8a72e93d4fd24764414a2bf0d5ad7a1069f2abd",
+      "role": "release",
+      "revoked": false
+    },
+    {
+      "key_id": "revoked-key-3",
+      "alg": "Ed25519",
+      "pub_key_hex": "24653dbc1146c8dc87a3aa920e21d997f8d4b6a879898d812c231d968f604c43",
+      "role": "release",
+      "revoked": true
+    }
+  ],
+  "threshold": 2,
+  "allowed_device_classes": [
+    "bmc-node-a"
+  ],
+  "allowed_hardware_compat": [
+    "hw-rev-1",
+    "hw-rev-2"
+  ],
+  "flash_regions": [
+    {
+      "name": "boot",
+      "base_offset": 0,
+      "size_bytes": 65536
+    },
+    {
+      "name": "fw-main",
+      "base_offset": 65536,
+      "size_bytes": 1048576
+    }
+  ],
+  "min_sequence_number": 10,
+  "min_security_version": 3,
+  "max_manifest_ttl_secs": 604800,
+  "max_payload_bytes": 1048576,
+  "max_decompression_ratio": 10,
+  "reference_time_epoch": 1797696000,
+  "allow_unsigned": false
+}

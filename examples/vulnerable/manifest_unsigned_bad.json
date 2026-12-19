@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "manifest_id": "vuln-unsigned-rollback-compat",
+  "device_class": "rogue-device",
+  "hardware_compat": ["unknown-board"],
+  "sequence_number": 1,
+  "security_version": 0,
+  "firmware_version": "0.9.0",
+  "issued_at_epoch": 1760000000,
+  "expires_at_epoch": 1765000000,
+  "payloads": [
+    {
+      "target_path": "images/fw.bin",
+      "size_bytes": 32,
+      "sha256": "invalid-sha256-digest",
+      "flash_offset": 65536,
+      "image_region": "fw-main",
+      "compression": "zstd",
+      "declared_uncompressed_bytes": 32000
+    }
+  ],
+  "signatures": [],
+  "x_vendor_debug": true
+}

@@ -1,0 +1,36 @@
+{
+  "device_class": "bmc-node-a",
+  "expires_at_epoch": 1797782400,
+  "firmware_version": "2.4.0",
+  "hardware_compat": [
+    "hw-rev-1"
+  ],
+  "issued_at_epoch": 1797695700,
+  "manifest_id": "vuln-tampered-malleable-sig",
+  "payloads": [
+    {
+      "compression": "none",
+      "declared_uncompressed_bytes": 63,
+      "flash_offset": 65536,
+      "image_region": "fw-main",
+      "sha256": "8e117dfbbf673d902700bc8c3209bff975af1e2b94cdb96f7d4938138e1a21bd",
+      "size_bytes": 63,
+      "target_path": "firmware.bin"
+    }
+  ],
+  "schema_version": 1,
+  "security_version": 4,
+  "sequence_number": 12,
+  "signatures": [
+    {
+      "alg": "Ed25519",
+      "key_id": "release-key-1",
+      "sig_hex": "09901d9f3d5c1e719bd7cbd4a9f1313549d3c44830fc6447a3d444af38cbce866b22cb67a58e392e473225684551ae4c6c363d5ac2532c91e63e5d718c160509"
+    },
+    {
+      "alg": "Ed25519",
+      "key_id": "release-key-2",
+      "sig_hex": "aafdc33878a87edbd2fa477446ec2860880fce57f9cd848bba14c87af6588766f04d48ca353bb74a2af0fbaa3e25666938fd7da5958f95b09cca21dce76be312"
+    }
+  ]
+}

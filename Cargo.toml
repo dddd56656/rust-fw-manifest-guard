@@ -1,0 +1,17 @@
+[package]
+name = "fw-manifest-guard"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Offline firmware/software update manifest verifier with Ed25519 quorum, anti-rollback, flash bounds checks, and OASIS SARIF v2.1.0 output"
+repository = "https://github.com/dddd56656/rust-fw-manifest-guard"
+
+[dependencies]
+ed25519-dalek = "2"
+getrandom = "0.2"
+hex = "0.4"
+semver = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+walkdir = "2"

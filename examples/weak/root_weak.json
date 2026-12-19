@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "trusted_keys": [
+    {
+      "key_id": "weak-key-1",
+      "alg": "Ed25519",
+      "pub_key_hex": "d75a980182b10ab7d54bfed3c964073a0ee172f3daa62325af021a68f707511a",
+      "role": "release",
+      "revoked": false
+    },
+    {
+      "key_id": "weak-key-1",
+      "alg": "Ed25519",
+      "pub_key_hex": "d75a980182b10ab7d54bfed3c964073a0ee172f3daa62325af021a68f707511a",
+      "role": "release",
+      "revoked": false
+    }
+  ],
+  "threshold": 1,
+  "allowed_device_classes": ["bmc-node-a"],
+  "allowed_hardware_compat": ["hw-rev-1"],
+  "flash_regions": [
+    {
+      "name": "fw-main",
+      "base_offset": 65536,
+      "size_bytes": 1048576
+    }
+  ],
+  "min_sequence_number": 10,
+  "min_security_version": 3,
+  "max_manifest_ttl_secs": 40000000,
+  "max_payload_bytes": 1048576,
+  "max_decompression_ratio": 50,
+  "reference_time_epoch": 1797696000,
+  "allow_unsigned": true
+}

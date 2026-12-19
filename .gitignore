@@ -1,0 +1,14 @@
+/target
+*.pdb
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+dist/
+tmp/
+*.tmp
+.DS_Store
+Thumbs.db

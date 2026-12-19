@@ -1,0 +1,36 @@
+{
+  "device_class": "bmc-node-a",
+  "expires_at_epoch": 1797782400,
+  "firmware_version": "2.4.0",
+  "hardware_compat": [
+    "hw-rev-1"
+  ],
+  "issued_at_epoch": 1797695700,
+  "manifest_id": "clean-fw-2026-001",
+  "payloads": [
+    {
+      "compression": "none",
+      "declared_uncompressed_bytes": 63,
+      "flash_offset": 65536,
+      "image_region": "fw-main",
+      "sha256": "8e117dfbbf673d902700bc8c3209bff975af1e2b94cdb96f7d4938138e1a21bd",
+      "size_bytes": 63,
+      "target_path": "firmware.bin"
+    }
+  ],
+  "schema_version": 1,
+  "security_version": 4,
+  "sequence_number": 12,
+  "signatures": [
+    {
+      "alg": "Ed25519",
+      "key_id": "release-key-1",
+      "sig_hex": "f8673ee51c994a482371c3de68d29b1d46633dd3feea1693b067769094fd4a22ed8adf1d13d5aab59f7bad38f74d2d18f156e3dd4059ab75bb6d3ab8632ce008"
+    },
+    {
+      "alg": "Ed25519",
+      "key_id": "release-key-2",
+      "sig_hex": "d790616f604f51e25a0483674058f5992fbf62db61eab4b35d162476f61aeb661c45c42b5f7321b5d4b9a6532a88c3df8911421f4d2cb7a67b64815eafaf9401"
+    }
+  ]
+}
